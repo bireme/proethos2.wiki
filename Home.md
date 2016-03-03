@@ -1,1 +1,1 @@
-* [[User Stories x Flujos|User-Stories----Fluxos]]
+* [[User Stories x Flujos|User-Stories-x-Fluxos]]
