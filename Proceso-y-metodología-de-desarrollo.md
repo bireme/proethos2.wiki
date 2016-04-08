@@ -1,5 +1,5 @@
-El proceso de trabajo será de esta manera:
-* Fue creado _User Stories_ basado en la antiga versíon del sistema. Las especificaciones del sistema están registradas en issues categorizados en el Milestone ["_User Stories_"](https://github.com/bireme/proethos2/milestones/User%20Stories). Cada issue (user story) representa algo que un tipo de usuario necesita hacer dentro del sistema. Cada issue está categorizado por 3 tipos de labels
+El proceso de trabajo seguirá el siguiente flujo:
+* Fue creado _User Stories_ basadas en la antigua versíon del sistema. Las especificaciones del sistema están registradas en issues categorizados en el Milestone ["_User Stories_"](https://github.com/bireme/proethos2/milestones/User%20Stories). Cada issue (user story) representa algo que un tipo de usuario necesita hacer dentro del sistema. Cada issue está categorizado por 3 tipos de labels
   * Amarillo – determina el tipo de usuario
   * Azul – determina el módulo de la plataforma
   * Negro – determina que el issue es una user story
