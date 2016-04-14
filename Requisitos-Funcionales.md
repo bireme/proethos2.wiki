@@ -1,6 +1,6 @@
 Mockups
 -------
-
+Además de los mockups abajo, los requisitos funcionales tambiém están documentados en las [User Stories](https://github.com/bireme/proethos2/milestones/User%20Stories). 
 - Home: [[https://github.com/bireme/proethos2/blob/master/doc/mockup/1.png]]
 - Envío del protocolo: [[https://github.com/bireme/proethos2/blob/master/doc/mockup/2.png]]
 - Envío del protocolo: [[https://github.com/bireme/proethos2/blob/master/doc/mockup/3.png]]
