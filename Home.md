@@ -3,4 +3,4 @@
 * [[Requisitos No Funcionales|Requisitos-No-Funcionales]]
 * [[Modelo de Datos|Modelo-de-Datos]]
 * [[Proceso y metodología de desarrollo]]
-* [[Registro de Interacciones - Sprints]]
+* [[Registro de las Interacciones de Desarrollo (Sprints)]]
