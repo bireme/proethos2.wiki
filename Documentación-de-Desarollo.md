@@ -4,3 +4,4 @@ Estados de un protocol
 | ------ | ----------- |
 | D      | Draft       |
 | S      | Submitted   |
+| R      | Refused     |
