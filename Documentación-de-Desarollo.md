@@ -6,3 +6,4 @@ Estados de un protocol
 | S      | Submitted   |
 | R      | Rejected                    |
 | I      | Waiting Initial Avaliation  |
+| E      | Waiting Committee |
