@@ -1,2 +1,6 @@
 Estados de un protocol
 ======================
+| Letter | Description |
+| ------ | ----------- |
+| D      | Draft       |
+| S      | Submitted   |
