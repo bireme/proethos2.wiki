@@ -5,4 +5,4 @@ Estados de un protocol
 | D      | Draft       |
 | S      | Submitted   |
 | R      | Rejected                    |
-| D      | Waiting Initial Avaliation  |
+| C      | Waiting Initial Avaliation  |
