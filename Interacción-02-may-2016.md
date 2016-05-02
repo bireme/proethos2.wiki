@@ -6,6 +6,7 @@
 
 **Principales conclusiones:**
 - Instalación del ambiente de homologación en BIREME.
+- Enviar para Carla, Tania, Renato el ejenplo de PDF.
 - Los siguientes issues necesitan ser enseñados nuevamente a Tania y Carla, considerando problemas en el ambiente de pruebas de Moacir: #93, #92, #90, #88, #86, #78
 - Priorizar para el próximo Sprint la User Story que implementa el menu del usuario para poder enlazar las funcionalidades que están en desarrollo.
 - Documentar la instalación de la nueva versión con los requisitos, librerias, etc
