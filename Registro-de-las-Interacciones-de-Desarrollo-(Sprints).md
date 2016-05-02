@@ -1,3 +1,4 @@
 ## Memoria de las reuniones de interacción para el desarrollo de la plataforma ProEthos 2.0
 
 * [[Interacción 25-abr-2016]]
+* [[Interacción 02-may-2016]]
