@@ -12,3 +12,4 @@
 - Documentar la instalación de la nueva versión con los requisitos, librerias, etc
 - #87: gravar la razón del rechazo en el histórico del protocolo y mostrar en la pantalla de visualización del protocolo, para todos los usuarios, el box naranja que destaca la razón.
 - Incluir en la submisión del protocolo la opción "Prior Scientific Approval"
+- Crear issue específico para envio de correos, lo cual será definido su escopo a partir de la simulación de todos los pasos del flujo completo de funcionamiento del sistema.
