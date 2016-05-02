@@ -4,6 +4,8 @@
 
 **Sprint:** https://github.com/bireme/proethos2/milestones/Sprint%20-%20Abril%202
 
+**Proximas UE:** #19, #27, #31, #32, #2, #100
+
 **Principales conclusiones:**
 - Instalación del ambiente de homologación en BIREME.
 - Enviar para Carla, Tania, Renato el ejenplo de PDF.
