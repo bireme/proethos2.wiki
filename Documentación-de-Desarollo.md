@@ -7,3 +7,4 @@ Estados de un protocol
 | R      | Rejected                    |
 | I      | Waiting Initial Avaliation  |
 | E      | Waiting Committee |
+| H      | Scheduled |
