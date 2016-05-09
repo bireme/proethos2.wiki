@@ -4,7 +4,7 @@
 
 **Sprint:** https://github.com/bireme/proethos2/issues?q=milestone%3A"Sprint+-+May+1"
 
-**Proximas UE:** 
+**Proximas UE:** #34, #6, #5
 
 **Principales conclusiones:**
 - Presentadas las funcionalidades que no pudieron ser enseñadas en el ultimo sprint:
