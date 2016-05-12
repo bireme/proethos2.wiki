@@ -8,3 +8,4 @@ Estados de un protocol
 | I      | Waiting Initial Avaliation  |
 | E      | Waiting Committee |
 | H      | Scheduled |
+| F      | Excemptted |
