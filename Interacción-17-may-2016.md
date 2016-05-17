@@ -16,3 +16,5 @@
  * En el botón de visualización, mostrar un header con los metadatos de la reunión (fecha, asunto y pauta), seguido da lista de protocolos elegidos para evaluación. (#123)
  * Permitir la impresión de esta pantalla de visualización de los datos de la reunión (#124)
 
+1. Feedback issue #106:
+ * El tipo de archivo generado en el momento de la sumissión del protocolo deverá llamarse "Protocolo Final".
