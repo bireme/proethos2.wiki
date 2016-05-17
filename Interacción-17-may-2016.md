@@ -10,5 +10,5 @@
 
 1. La próxima reunión será el 23/mayo para revisión del Sprint May 3, sin la presencia de Renato que estará viajando a Brasília.
 
-2. El ambiente de pruebas que será utilizado por Tania y Carla todavia no fue instalado en el servidor hospedado en BIREME y la previsión es tenerlo listo hasta el lunes 23/mayo. Este ambiente es importante para validar el desarrollo de las user stories que ya fueron tratadas en los sprints anteriores y generar un flujo de validación durante la liberación de los desarrollos durante los sprints.
+2. El ambiente de pruebas que será utilizado por Tania y Carla todavia no fue instalado en el servidor hospedado en BIREME y la previsión es tenerlo listo hasta el lunes 23/mayo. Este ambiente es importante para validar el desarrollo de las user stories que ya fueron tratadas en los sprints anteriores y generar un flujo de validación durante en desarrollo e integración de las funcionalidades del ProEthos 2.0 durante los sprints.
 
