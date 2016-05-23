@@ -8,4 +8,6 @@
 
 **Principales conclusiones:**
 
-
+- Criar a tela de login
+- Criar a tela de crud de roles
+- criar a tela de primeiro acesso
