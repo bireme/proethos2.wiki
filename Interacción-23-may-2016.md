@@ -11,3 +11,4 @@
 - Criar a tela de login
 - Criar a tela de crud de roles
 - criar a tela de primeiro acesso
+- membro da secretaria cair direto na listagem de protocolos do committee
