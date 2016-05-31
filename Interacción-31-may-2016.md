@@ -10,4 +10,6 @@
 * La pantalla inicial de ProEthos 2.0 debe tener, además del login, el mismo menu de ProEthos actual y las funciones de olvido su contraseña y usuario nuevo. El usuario nuevo siempre es creado con un status de pendiente, hasta que alguien del comité cambie su status y le de un perfil (perfil standard es investigador para nuevos usuarios);
 * Poner CAPTCHA en la pantalla de creación de nuevo usuario
 * Cuando se crea un usuario a través de la pantalla de administración de usuarios, un correo es enviado automaticamente para el usuario con un enlace de alteración de la contraseña.
+* Instalar el ambiente de homologación en servidor de BIREME
+
 
