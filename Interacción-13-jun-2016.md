@@ -8,6 +8,7 @@
 - https://github.com/bireme/proethos2/issues/166
 - https://github.com/bireme/proethos2/issues/165
 - https://github.com/bireme/proethos2/issues/79
+- https://github.com/bireme/proethos2/issues/1
 
 **Principales conclusiones:**
 - links de FAQ e Contato não estão funcionando, quando deslogado.
