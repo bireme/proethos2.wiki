@@ -1,2 +1,3 @@
+- [[Instalación|instalacion]]
 - [[Datos|datos]]
 - [[How to|how-to]]
