@@ -9,4 +9,7 @@ Estados de un protocol
 | E      | Waiting Committee |
 | H      | Scheduled |
 | F      | Excemptted |
-| A      | Accepted |
+| A      | Approved |
+| N      | Not approved |
+| C      | Condicional Aprroval |
+| X      | Expedite Approval |
