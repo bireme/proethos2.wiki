@@ -9,3 +9,4 @@ Estados de un protocol
 | E      | Waiting Committee |
 | H      | Scheduled |
 | F      | Excemptted |
+| A      | Accepted |
