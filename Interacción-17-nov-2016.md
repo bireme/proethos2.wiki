@@ -5,7 +5,7 @@
 **Principales conclusiones:**
 
 - Kick-off de la versión ProeEthos 2.0 beta
-- Definición del [Sprint Nov 1](https://github.com/bireme/proethos2/milestone/24) con los issues identificados como bug, de acuerdo a los problemas identificados en el uso con los paises.
+- Definición del [Sprint Nov 1](https://github.com/bireme/proethos2/milestone/24) con los issues identificados como bug, de acuerdo a los problemas identificados en el uso con los paises. Issues críticos: #305 y #307.
 - Revisión de los entregables para los próximos 120 días:
  - 30 días
    - Generación de e-mails automáticos para apoyar el monitoreo de los plazos informados en el registro del protocolo
