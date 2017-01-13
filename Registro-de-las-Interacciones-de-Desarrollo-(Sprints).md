@@ -3,7 +3,7 @@
 ### Versión beta
 * Jan/17
 
-  [[Interacción 05-jan-2017]]
+  [[Interacción 05-jan-2017]] |   [[Interacción 13-jan-2017]]
 * Dez/16
 
   [[Interacción 01-dez-2016]] | [[Interacción 19-dez-2016]]
