@@ -13,6 +13,8 @@
 - Gestión del próximo sprint
  1. Agendar reunión para el próximo Lunes 30.
  1. Priorizar el desarrollo de la sumisión de protocolos en más de un idioma. (#333)
+ 1. Tania necesita validar los issues que están en status de Testing (https://github.com/bireme/proethos2/projects/2)
+ 1. Revisar el proximo Lunes 30 los issues pendientes de los milestones antiguos.
 
 - Tickets novos:
   - https://github.com/bireme/proethos2/issues/333
