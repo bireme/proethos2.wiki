@@ -1,6 +1,10 @@
 ## Memoria de las reuniones de interacción para el desarrollo de la plataforma ProEthos 2.0
 
 ### Versión beta
+* Mar/17
+
+  [[Interacción 20-mar-2017]]
+
 * Feb/17
 
   [[Interacción 22-feb-2017]]
