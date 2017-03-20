@@ -1,4 +1,4 @@
-# Información acerca del desarrollo del ProEthos 2
+# Información acerca del proyecto de desarrollo del ProEthos 2
 * [[User Stories x Flujos|User-Stories-x-Flujos]]
 * [[Requisitos Funcionales|Requisitos-Funcionales]]
 * [[Requisitos No Funcionales|Requisitos-No-Funcionales]]
