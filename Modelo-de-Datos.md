@@ -1,1 +1,1 @@
-[![Modelo de Datos](https://raw.githubusercontent.com/bireme/proethos2/master/doc/img/erm.png)](https://raw.githubusercontent.com/bireme/proethos2/master/doc/img/erm.png)
+[![Modelo de Datos](https://raw.githubusercontent.com/bireme/proethos2/master/doc/img/erm-proethos2.png)](https://raw.githubusercontent.com/bireme/proethos2/master/doc/img/erm-proethos2.png)
